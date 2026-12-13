@@ -1,6 +1,6 @@
 // ── Version Control — Service Worker Template ────────────────────────────────
 //
-// "3.4.0", "mymusic", "/mymusic-public/" and ["/mymusic-public/","/mymusic-public/assets/index-BBb95gGy.js","/mymusic-public/assets/index-DeLBpSDf.css","/mymusic-public/assets/leaflet-src-Cje13lIy.js","/mymusic-public/assets/leaflet-vh-t_kPv.css","/mymusic-public/favicon.ico","/mymusic-public/icon-192.png","/mymusic-public/icon-512.png","/mymusic-public/index.html","/mymusic-public/manifest.json","/mymusic-public/samples.json"] are replaced
+// "3.4.0", "mymusic", "/mymusic-public/" and ["/mymusic-public/","/mymusic-public/assets/index-BJu7lXGo.js","/mymusic-public/assets/index-DeLBpSDf.css","/mymusic-public/assets/leaflet-src-DUNkC-AI.js","/mymusic-public/assets/leaflet-vh-t_kPv.css","/mymusic-public/favicon.ico","/mymusic-public/icon-192.png","/mymusic-public/icon-512.png","/mymusic-public/index.html","/mymusic-public/manifest.json","/mymusic-public/samples.json"] are replaced
 // at build time by the viteVersionControl() plugin
 // (packages/version-control/vite-plugin/index.js).
 //
@@ -20,7 +20,7 @@
 const VERSION    = typeof "3.4.0"  !== "undefined" ? "3.4.0"  : "dev";
 const SLUG       = typeof "mymusic"     !== "undefined" ? "mymusic"     : "app";
 const BASE_PATH  = typeof "/mymusic-public/"     !== "undefined" ? "/mymusic-public/"     : "/";
-const PRECACHE   = typeof ["/mymusic-public/","/mymusic-public/assets/index-BBb95gGy.js","/mymusic-public/assets/index-DeLBpSDf.css","/mymusic-public/assets/leaflet-src-Cje13lIy.js","/mymusic-public/assets/leaflet-vh-t_kPv.css","/mymusic-public/favicon.ico","/mymusic-public/icon-192.png","/mymusic-public/icon-512.png","/mymusic-public/index.html","/mymusic-public/manifest.json","/mymusic-public/samples.json"] !== "undefined" ? ["/mymusic-public/","/mymusic-public/assets/index-BBb95gGy.js","/mymusic-public/assets/index-DeLBpSDf.css","/mymusic-public/assets/leaflet-src-Cje13lIy.js","/mymusic-public/assets/leaflet-vh-t_kPv.css","/mymusic-public/favicon.ico","/mymusic-public/icon-192.png","/mymusic-public/icon-512.png","/mymusic-public/index.html","/mymusic-public/manifest.json","/mymusic-public/samples.json"] : [];
+const PRECACHE   = typeof ["/mymusic-public/","/mymusic-public/assets/index-BJu7lXGo.js","/mymusic-public/assets/index-DeLBpSDf.css","/mymusic-public/assets/leaflet-src-DUNkC-AI.js","/mymusic-public/assets/leaflet-vh-t_kPv.css","/mymusic-public/favicon.ico","/mymusic-public/icon-192.png","/mymusic-public/icon-512.png","/mymusic-public/index.html","/mymusic-public/manifest.json","/mymusic-public/samples.json"] !== "undefined" ? ["/mymusic-public/","/mymusic-public/assets/index-BJu7lXGo.js","/mymusic-public/assets/index-DeLBpSDf.css","/mymusic-public/assets/leaflet-src-DUNkC-AI.js","/mymusic-public/assets/leaflet-vh-t_kPv.css","/mymusic-public/favicon.ico","/mymusic-public/icon-192.png","/mymusic-public/icon-512.png","/mymusic-public/index.html","/mymusic-public/manifest.json","/mymusic-public/samples.json"] : [];
 
 const CACHE_NAME = `${SLUG}-v${VERSION}`;
 const INDEX_URL  = `${BASE_PATH}index.html`;
